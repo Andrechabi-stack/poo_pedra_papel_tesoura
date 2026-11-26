@@ -1,1 +1,23 @@
 dados.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# VS Code
+.vscode/
+
+# Segredos e configurações locais
+.env
+
+# Windows
+Thumbs.db
+Desktop.ini
